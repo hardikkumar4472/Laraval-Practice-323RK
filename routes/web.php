@@ -5,6 +5,7 @@ use App\Http\Controllers\UserController;
 use App\Http\Controllers\StudentController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\TempController;
 use Illuminate\Http\Request;
 
 /*
@@ -96,3 +97,4 @@ Route::get('/sum',function(){
     $b=6;
     return $a+$b;
 });
+Route::get('/student1/{id}/{name}/{course}', [TempController::class, 'show']);
