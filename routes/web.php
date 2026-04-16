@@ -6,6 +6,8 @@ use App\Http\Controllers\StudentController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\TempController;
+use App\Http\Controllers\project1controller;
+use App\Http\Controllers\project2controller;
 use Illuminate\Http\Request;
 
 /*
@@ -98,3 +100,5 @@ Route::get('/sum',function(){
     return $a+$b;
 });
 Route::get('/student1/{id}/{name}/{course}', [TempController::class, 'show']);
+Route::get('/project1/{id}',[project1controller::class,'show']);
+Route::get('/project2',[project2controller::class,'show']);
